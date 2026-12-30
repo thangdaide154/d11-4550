@@ -1,0 +1,4 @@
+# Bỏ qua thư mục ảnh gốc dung lượng lớn (trang dùng ảnh đã tối ưu trong assets/images/)
+anh/
+.DS_Store
+Thumbs.db
