@@ -998,11 +998,11 @@
     const ctx = fwCanvas.getContext('2d');
     const COLORS = [
       '#FFE9A3', // Champagne gold
-      '#F8CA57', // Imperial gold
+      '#F8CA57', // Royal gold
       '#FFF8DE', // Warm ivory spark
-      '#FFB07C', // Peach rose gold
-      '#FF6B7A', // Festive crimson spark
-      '#F4A236'  // Deep apricot gold
+      '#FF8C42', // D11 signature sunset orange
+      '#7DD3FC', // Sapphire ice spark
+      '#F59E0B'  // Warm amber gold
     ];
 
     let width = 0;
